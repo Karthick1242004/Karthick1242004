@@ -4,7 +4,7 @@
  "bio": "Founder of Caliber Tech | MERN stack | NEXT JS | CSS | Frontend Developer | Videographer | Photographer",
  "followers": 30,
  "public_repos": 84,
- "total_contributions": 858,
+ "total_contributions": 860,
  "days": [
   {
    "date": "2025-11-30",
@@ -1484,17 +1484,32 @@
   },
   {
    "date": "2026-12-04",
+   "count": 2
+  },
+  {
+   "date": "2026-12-05",
    "count": 0
   }
  ],
  "repos": {
+  "haston": {
+   "description": null,
+   "url": "https://github.com/Karthick1242004/haston",
+   "homepage": "https://haston-sable.vercel.app",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-04T10:03:03Z",
+   "fork": false,
+   "language": "TypeScript",
+   "language_color": "#3178c6"
+  },
   "Karthick1242004": {
    "description": null,
    "url": "https://github.com/Karthick1242004/Karthick1242004",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-03T00:28:53Z",
+   "pushed_at": "2026-12-04T03:10:58Z",
    "fork": false,
    "language": "Python",
    "language_color": "#3572A5"
@@ -1517,17 +1532,6 @@
    "stars": 1,
    "forks": 1,
    "pushed_at": "2026-11-02T07:26:18Z",
-   "fork": false,
-   "language": "TypeScript",
-   "language_color": "#3178c6"
-  },
-  "haston": {
-   "description": null,
-   "url": "https://github.com/Karthick1242004/haston",
-   "homepage": "https://haston-sable.vercel.app",
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-10-26T08:51:38Z",
    "fork": false,
    "language": "TypeScript",
    "language_color": "#3178c6"
