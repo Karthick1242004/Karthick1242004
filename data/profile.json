@@ -4,7 +4,7 @@
  "bio": "Founder of Caliber Tech | MERN stack | NEXT JS | CSS | Frontend Developer | Videographer | Photographer",
  "followers": 30,
  "public_repos": 84,
- "total_contributions": 860,
+ "total_contributions": 859,
  "days": [
   {
    "date": "2025-12-07",
@@ -1465,16 +1465,31 @@
   {
    "date": "2026-12-06",
    "count": 0
+  },
+  {
+   "date": "2026-12-07",
+   "count": 2
   }
  ],
  "repos": {
+  "vsrc": {
+   "description": null,
+   "url": "https://github.com/Karthick1242004/vsrc",
+   "homepage": "https://vsrc-weld.vercel.app",
+   "stars": 1,
+   "forks": 1,
+   "pushed_at": "2026-12-07T11:18:51Z",
+   "fork": false,
+   "language": "TypeScript",
+   "language_color": "#3178c6"
+  },
   "Karthick1242004": {
    "description": null,
    "url": "https://github.com/Karthick1242004/Karthick1242004",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-05T10:41:29Z",
+   "pushed_at": "2026-12-06T10:22:43Z",
    "fork": false,
    "language": "Python",
    "language_color": "#3572A5"
@@ -1497,17 +1512,6 @@
    "stars": 0,
    "forks": 0,
    "pushed_at": "2026-11-13T13:23:56Z",
-   "fork": false,
-   "language": "TypeScript",
-   "language_color": "#3178c6"
-  },
-  "vsrc": {
-   "description": null,
-   "url": "https://github.com/Karthick1242004/vsrc",
-   "homepage": "https://vsrc-weld.vercel.app",
-   "stars": 1,
-   "forks": 1,
-   "pushed_at": "2026-11-02T07:26:18Z",
    "fork": false,
    "language": "TypeScript",
    "language_color": "#3178c6"
