@@ -3,8 +3,8 @@
  "name": "karthickrajan S",
  "bio": "Founder of Caliber Tech | MERN stack | NEXT JS | CSS | Frontend Developer | Videographer | Photographer",
  "followers": 30,
- "public_repos": 84,
- "total_contributions": 861,
+ "public_repos": 83,
+ "total_contributions": 863,
  "days": [
   {
    "date": "2025-12-07",
@@ -1480,7 +1480,11 @@
   },
   {
    "date": "2026-12-10",
-   "count": 2
+   "count": 3
+  },
+  {
+   "date": "2026-12-11",
+   "count": 1
   }
  ],
  "repos": {
@@ -1490,21 +1494,10 @@
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-09T14:51:44Z",
+   "pushed_at": "2026-12-10T16:51:42Z",
    "fork": false,
    "language": "Python",
    "language_color": "#3572A5"
-  },
-  "vsrc": {
-   "description": null,
-   "url": "https://github.com/Karthick1242004/vsrc",
-   "homepage": "https://vsrc-weld.vercel.app",
-   "stars": 1,
-   "forks": 1,
-   "pushed_at": "2026-12-07T11:18:51Z",
-   "fork": false,
-   "language": "TypeScript",
-   "language_color": "#3178c6"
   },
   "haston": {
    "description": null,
