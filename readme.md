@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Karthick1242004"><img src="./cards/graph.svg" width="100%" alt="Contribution graph: 864 contributions on 184 days in the last year." /></a>
+<a href="https://github.com/Karthick1242004"><img src="./cards/graph.svg" width="100%" alt="Contribution graph: 860 contributions on 182 days in the last year." /></a>
 </p>
 
 <p align="center">
