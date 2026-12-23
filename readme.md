@@ -5,15 +5,15 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Karthick1242004"><img src="./cards/graph.svg" width="100%" alt="Contribution graph: 908 contributions on 186 days in the last year." /></a>
+<a href="https://github.com/Karthick1242004"><img src="./cards/graph.svg" width="100%" alt="Contribution graph: 917 contributions on 187 days in the last year." /></a>
 </p>
 
 <p align="center">
-<img src="./cards/activity.svg" width="100%" alt="906 contributions in the last 12 months. Current streak 2 days, longest 13 days. 185 active days. Busiest day Jul 7, 2026 with 30. Best month July 2026." />
+<img src="./cards/activity.svg" width="100%" alt="915 contributions in the last 12 months. Current streak 3 days, longest 13 days. 186 active days. Busiest day Jul 7, 2026 with 30. Best month July 2026." />
 </p>
 
 <p align="center">
-<a href="https://karthickrajans.vercel.app/"><img src="./cards/tile-portfolio.svg" width="32.5%" alt="Portfolio: 83 public repos. karthickrajans.vercel.app" /></a>
+<a href="https://karthickrajans.vercel.app/"><img src="./cards/tile-portfolio.svg" width="32.5%" alt="Portfolio: 84 public repos. karthickrajans.vercel.app" /></a>
 <a href="https://calibertech.vercel.app/"><img src="./cards/tile-startup.svg" width="32.5%" alt="Startup: Founder of Caliber Tech. calibertech.vercel.app" /></a>
 <a href="https://www.linkedin.com/in/karthickrajan-s/"><img src="./cards/tile-connect.svg" width="32.5%" alt="Connect: Say hi on LinkedIn. in/karthickrajan-s" /></a>
 </p>
