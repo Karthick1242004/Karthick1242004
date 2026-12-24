@@ -3,8 +3,8 @@
  "name": "karthickrajan S",
  "bio": "Founder of Caliber Tech | MERN stack | NEXT JS | CSS | Frontend Developer | Videographer | Photographer",
  "followers": 30,
- "public_repos": 84,
- "total_contributions": 917,
+ "public_repos": 83,
+ "total_contributions": 953,
  "days": [
   {
    "date": "2025-12-21",
@@ -1476,28 +1476,21 @@
   },
   {
    "date": "2026-12-23",
-   "count": 6
+   "count": 31
+  },
+  {
+   "date": "2026-12-24",
+   "count": 11
   }
  ],
  "repos": {
-  "backstage": {
-   "description": null,
-   "url": "https://github.com/Karthick1242004/backstage",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushed_at": "2026-12-23T08:32:42Z",
-   "fork": false,
-   "language": null,
-   "language_color": null
-  },
   "Karthick1242004": {
    "description": null,
    "url": "https://github.com/Karthick1242004/Karthick1242004",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-22T08:53:18Z",
+   "pushed_at": "2026-12-23T08:46:54Z",
    "fork": false,
    "language": "Python",
    "language_color": "#3572A5"
