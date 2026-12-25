@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Karthick1242004"><img src="./cards/graph.svg" width="100%" alt="Contribution graph: 953 contributions on 188 days in the last year." /></a>
+<a href="https://github.com/Karthick1242004"><img src="./cards/graph.svg" width="100%" alt="Contribution graph: 956 contributions on 188 days in the last year." /></a>
 </p>
 
 <p align="center">
-<img src="./cards/activity.svg" width="100%" alt="951 contributions in the last 12 months. Current streak 4 days, longest 13 days. 187 active days. Busiest day Dec 23, 2026 with 31. Best month July 2026." />
+<img src="./cards/activity.svg" width="100%" alt="954 contributions in the last 12 months. Current streak 4 days, longest 13 days. 187 active days. Busiest day Dec 23, 2026 with 31. Best month July 2026." />
 </p>
 
 <p align="center">
